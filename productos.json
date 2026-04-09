@@ -1,0 +1,30 @@
+[
+  {
+    "titulo": "Laptop Universitaria",
+    "descripcion": "Una laptop universitaria apta para cualquier investigacion o proyecto"
+  },
+  {
+    "titulo": "Tablet",
+    "descripcion": "Aqui puedes apuntar tus notas sin necesidad de gastar hojas, ayudando a proteger el medio ambiente"
+  },
+  {
+    "titulo": "Audifonos Bluetooth",
+    "descripcion": "Asiste a las clases virtuales sin distracciones"
+  },
+  {
+    "titulo": "Mouse Inalambrico",
+    "descripcion": "Gran implemento para tu laptop universitaria"
+  },
+  {
+    "titulo": "Calculadora Cientifica",
+    "descripcion": "La herramienta que te ayudara en matematicas"
+  },
+  {
+    "titulo": "Disco Duro Externo SSD",
+    "descripcion": "Necesario si deseas tener el espacio suficiente para todos tus trabajos"
+  },
+  {
+    "titulo": "USB",
+    "descripcion": "Un metodo de almacenamiento compacto y rapido de utilizar"
+  }
+]
